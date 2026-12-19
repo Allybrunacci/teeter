@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs><radialGradient id="lamp" cx="50%" cy="0%" r="90%"><stop offset="0" stop-color="#FFCD82" stop-opacity=".45"/><stop offset="1" stop-color="#FFCD82" stop-opacity="0"/></radialGradient></defs>
+  <rect width="64" height="64" rx="14" fill="#2A1B12"/>
+  <rect width="64" height="64" rx="14" fill="url(#lamp)"/>
+  <g stroke="#3A2717" stroke-width="1.6" stroke-linejoin="round">
+    <rect x="18" y="47" width="28" height="7" rx="1.2" fill="#DDB27A"/>
+    <rect x="18" y="40" width="9.33" height="7" fill="#C99A62"/><rect x="27.33" y="40" width="9.33" height="7" fill="#C99A62"/><rect x="36.67" y="40" width="9.33" height="7" fill="#C99A62"/>
+    <rect x="26" y="33" width="28" height="7" rx="1.2" fill="#F2C230"/>
+    <rect x="18" y="26" width="9.33" height="7" fill="#C99A62"/><rect x="27.33" y="26" width="9.33" height="7" fill="#C99A62"/><rect x="36.67" y="26" width="9.33" height="7" fill="#C99A62"/>
+    <rect x="18" y="19" width="28" height="7" rx="1.2" fill="#DDB27A"/>
+    <rect x="18" y="12" width="9.33" height="7" fill="#C99A62"/><rect x="36.67" y="12" width="9.33" height="7" fill="#C99A62"/>
+  </g>
+</svg>
